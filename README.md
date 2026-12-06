@@ -76,17 +76,6 @@ class MinyeongPark:
 
 <br/>
 
-### 📸 [값진날 (gapjinnal)](https://github.com/mingdevu/gapjinnal) — 추억 사진에 서로 값을 매기는 앱
-> 친구들과의 추억 사진을 올리고 서로 가격을 매기며 노는 서비스
-
-- 🔗 배포: `TODO(배포 링크 넣기)`
-
-<br/>
-
-### 🎵 music-rag `🚧 WIP`
-> 자연어 음악 검색 + 장르 분류 + LLM 설명
-
-<br/>
 
 ## 🛠️ Tech Stack
 
