@@ -27,7 +27,6 @@ class MinyeongPark:
     focus      = ["LLM", "RAG", "Multimodal", "STT / TTS", "Prompt Engineering"]
     awards     = "대상 x2 🏆"
     habit      = "꾸준한 TIL 작성 ✍️"
-    languages  = {"G-TELP": 92, "TOEIC": 840, "English": "conversational"}
 
     def motto(self):
         return "감으로 고르지 않고, 같은 조건에서 측정해서 고른다."
